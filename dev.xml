@@ -1,5 +1,7 @@
-These are the changes from defect branch
-This is from feature branch
-This is for the hotfix.
-THis is for another hotfix
-
+#!/bin/bash
+num=10
+if [ $((num % 2)) -eq 0 ]; then
+  echo "The number is even."
+else
+  echo "The number is odd."
+fi
